@@ -60,39 +60,6 @@ let garantiasSinRevisar =   [
 "tipoDeServicio": "Garantía Oster"
 },
 {
-"_id": "6b00ad4aef635261cb6059e1",
-"fechaDeIngreso": "2026-11-20",
-"horaDeIngreso": "15:27:53",
-"codigo": "IIG489",
-"producto": "cafetera oster digital",
-"falla": "no sale el agua",
-"referencia": "BVSTDC4403",
-"lugarDeCompra": "NEWELL BRANDS",
-"tipoDeServicio": "Garantía Oster"
-},
-{
-"_id": "6b0306191b742650354433bd",
-"fechaDeIngreso": "2026-11-22",
-"horaDeIngreso": "10:11:20",
-"codigo": "TME758",
-"producto": "batidora oster",
-"falla": "no prendió mas y sale chispas",
-"referencia": "2499",
-"lugarDeCompra": "ALMACENES UNIVERSAL",
-"tipoDeServicio": "Garantía Oster"
-},
-{
-"_id": "6b05a1246fa590e0c8ccc90a",
-"fechaDeIngreso": "2026-11-24",
-"horaDeIngreso": "09:37:22",
-"codigo": "BUT110",
-"producto": "freidora oster",
-"falla": "la señora dice que la prendio y de una se quemo la tapa de donde va las perillas",
-"referencia": "CKSTAF38MNS",
-"lugarDeCompra": "MANSIÓN ELECTRODOMESTICOS",
-"tipoDeServicio": "Garantía Oster"
-},
-{
 "_id": "6b05b00aa1d6ef7d52b0f3b8",
 "fechaDeIngreso": "2026-11-24",
 "horaDeIngreso": "10:40:57",
@@ -104,28 +71,6 @@ let garantiasSinRevisar =   [
 "tipoDeServicio": "Garantía Oster"
 },
 {
-"_id": "6b05eb750bf8c1c8c8b97635",
-"fechaDeIngreso": "2026-11-24",
-"horaDeIngreso": "14:54:28",
-"codigo": "SZB899",
-"producto": "plancha oster verde",
-"falla": "no prende ni calienta",
-"referencia": "GCSTCW-317",
-"lugarDeCompra": "TODO HOGAR DEL HUILA ROSMIRA",
-"tipoDeServicio": "Garantía Oster"
-},
-{
-"_id": "6b05eeb70bf8c1c8c8b97644",
-"fechaDeIngreso": "2026-11-24",
-"horaDeIngreso": "15:08:21",
-"codigo": "EGE380",
-"producto": "plancha oster",
-"falla": "no prende",
-"referencia": "GCSTCW-317",
-"lugarDeCompra": "TODOHOGAR DEL HUILA",
-"tipoDeServicio": "Garantía Oster"
-},
-{
 "_id": "6b074f37c161dcbf57c2abc6",
 "fechaDeIngreso": "2026-11-25",
 "horaDeIngreso": "16:12:21",
@@ -133,17 +78,6 @@ let garantiasSinRevisar =   [
 "producto": "batidora oster de 5 velocidades",
 "falla": "en el mometo de usarla se recalienta",
 "referencia": "002499-013-000",
-"lugarDeCompra": "HOMECENTER",
-"tipoDeServicio": "Garantía Oster"
-},
-{
-"_id": "6b07572ac161dcbf57c2abd6",
-"fechaDeIngreso": "2026-11-25",
-"horaDeIngreso": "16:46:17",
-"codigo": "DVC997",
-"producto": "cafetera oster perfect brew",
-"falla": "fallas el panel ya que no funciona",
-"referencia": "BVSTEM7301-013",
 "lugarDeCompra": "HOMECENTER",
 "tipoDeServicio": "Garantía Oster"
 },
@@ -212,28 +146,6 @@ let garantiasSinRevisar =   [
 "referencia": "L95830",
 "lugarDeCompra": "UNICO",
 "tipoDeServicio": "Garantía Universal"
-},
-{
-"_id": "6b09b2da476a0d8ce61ce467",
-"fechaDeIngreso": "2026-11-27",
-"horaDeIngreso": "11:42:01",
-"codigo": "EVB901",
-"producto": "extractor de jugos oster blanco",
-"falla": "no prende",
-"referencia": "FPSTJE316W",
-"lugarDeCompra": "EXITO SAMPEDRO",
-"tipoDeServicio": "Garantía Oster"
-},
-{
-"_id": "6b09b4fa476a0d8ce61ce476",
-"fechaDeIngreso": "2026-11-27",
-"horaDeIngreso": "11:51:05",
-"codigo": "VVT589",
-"producto": "freidora oster 7.5 digital",
-"falla": "tarjeta sin continuidad",
-"referencia": "CKSTAF75WDSSDF-013",
-"lugarDeCompra": "SAN PEDRO",
-"tipoDeServicio": "Garantía Oster"
 }
 ]
 

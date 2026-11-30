@@ -29,7 +29,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-06",
     "productoIngreso": "ventilador universal grande industrial",
     "lugarDeCompra": "ALMACENES UNIVERSAL",
-    "observaciones": "[martes, 17 de noviembre de 2026]motor-[jueves, 26 de noviembre de 2026]llega motor-[sábado, 28 de noviembre de 2026]reparada"
+    "observaciones": "[martes, 17 de noviembre de 2026]motor-[jueves, 26 de noviembre de 2026]llega motor-[sábado, 28 de noviembre de 2026]reparada-[sábado, 28 de noviembre de 2026]entregado ventilador industrial  reparado con motor nuevo"
   },
   {
     "codigo": "GRT-84101",
@@ -45,7 +45,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-10-29",
     "productoIngreso": "plancha universal steam flex",
     "lugarDeCompra": "ALMACENES UNIVERSAL",
-    "observaciones": "[martes, 17 de noviembre de 2026]automatico, fusible, cable-[martes, 24 de noviembre de 2026]creo que llegó plancha, alejandra no confirmo"
+    "observaciones": "[martes, 17 de noviembre de 2026]automatico, fusible, cable-[martes, 24 de noviembre de 2026]creo que llegó plancha, alejandra no confirmo-[sábado, 28 de noviembre de 2026]se le entrega plancha nueva "
   },
   {
     "codigo": "GRT-81952",

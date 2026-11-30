@@ -22,6 +22,17 @@ let garantiasNewells = [
     "observaciones": "[martes, 24 de noviembre de 2026]se pide valvula solenoide y tarjetas-[viernes, 27 de noviembre de 2026]Cambio de Producto"
   },
   {
+    "codigo": "WO-00504022",
+    "cliente": "LATAM",
+    "estado": "Aprobación pendiente",
+    "fecha": "30/11/2026",
+    "interno": "BUT110",
+    "fechaIngreso": "2026-11-24",
+    "productoIngreso": "freidora oster",
+    "lugarDeCompra": "MANSIÓN ELECTRODOMESTICOS",
+    "observaciones": "[lunes, 30 de noviembre de 2026]se pide carta"
+  },
+  {
     "codigo": "WO-00503205",
     "cliente": "LATAM",
     "estado": "En progreso",
@@ -31,6 +42,39 @@ let garantiasNewells = [
     "productoIngreso": "licuadora oster",
     "lugarDeCompra": "ALKOMPRAR",
     "observaciones": "[jueves, 26 de noviembre de 2026]se repara con cable prestado-[viernes, 27 de noviembre de 2026]se envia rotulo a amasita"
+  },
+  {
+    "codigo": "WO-00504021",
+    "cliente": "LATAM",
+    "estado": "En progreso",
+    "fecha": "30/11/2026",
+    "interno": "IIG489",
+    "fechaIngreso": "2026-11-20",
+    "productoIngreso": "cafetera oster digital",
+    "lugarDeCompra": "NEWELL BRANDS",
+    "observaciones": "[lunes, 30 de noviembre de 2026]conjunto calefaccion, se pide termostato y resistencia"
+  },
+  {
+    "codigo": "WO-00504023",
+    "cliente": "LATAM",
+    "estado": "En progreso",
+    "fecha": "30/11/2026",
+    "interno": "EVB901",
+    "fechaIngreso": "2026-11-27",
+    "productoIngreso": "extractor de jugos oster blanco",
+    "lugarDeCompra": "EXITO SAMPEDRO",
+    "observaciones": "[lunes, 30 de noviembre de 2026]motor"
+  },
+  {
+    "codigo": "WO-00504024",
+    "cliente": "LATAM",
+    "estado": "En progreso",
+    "fecha": "30/11/2026",
+    "interno": "VVT589",
+    "fechaIngreso": "2026-11-27",
+    "productoIngreso": "freidora oster 7.5 digital",
+    "lugarDeCompra": "SAN PEDRO",
+    "observaciones": "[lunes, 30 de noviembre de 2026]reparada con microsuiche"
   },
   {
     "codigo": "WO-00501319",
@@ -184,7 +228,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-06",
     "productoIngreso": "licuadora",
     "lugarDeCompra": "HOMECENTER",
-    "observaciones": "[martes, 17 de noviembre de 2026]tarjeta-[viernes, 20 de noviembre de 2026]Llega tarjeta-[sábado, 28 de noviembre de 2026]reparada"
+    "observaciones": "[martes, 17 de noviembre de 2026]tarjeta-[viernes, 20 de noviembre de 2026]Llega tarjeta-[sábado, 28 de noviembre de 2026]reparada-[sábado, 28 de noviembre de 2026]se le entrega licuadora repaada con tarjeta nueva"
   },
   {
     "codigo": "WO-00501158",
@@ -261,7 +305,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-05",
     "productoIngreso": "freidora oster 7 .5 litros digital",
     "lugarDeCompra": "EXITO",
-    "observaciones": "[martes, 17 de noviembre de 2026]motor y tarjeta de poder-[lunes, 23 de noviembre de 2026]Cambio de Producto"
+    "observaciones": "[martes, 17 de noviembre de 2026]motor y tarjeta de poder-[lunes, 23 de noviembre de 2026]Cambio de Producto-[sábado, 28 de noviembre de 2026]se envia carta a amadisitas"
   },
   {
     "codigo": "WO-00501300",
@@ -306,6 +350,17 @@ let garantiasNewells = [
     "productoIngreso": "cafetera Oster primalatte bar portacapsulas",
     "lugarDeCompra": "HOMECENTER",
     "observaciones": "[martes, 24 de noviembre de 2026]funciona perfectamente"
+  },
+  {
+    "codigo": "WO-00504020",
+    "cliente": "LATAM",
+    "estado": "Pre-terminado",
+    "fecha": "30/11/2026",
+    "interno": "DVC997",
+    "fechaIngreso": "2026-11-25",
+    "productoIngreso": "cafetera oster perfect brew",
+    "lugarDeCompra": "HOMECENTER",
+    "observaciones": "[lunes, 30 de noviembre de 2026]Reparada con ajuste interno"
   },
   {
     "codigo": "WO-00008264",
@@ -408,35 +463,5 @@ let garantiasNewells = [
     "cliente": "LATAM",
     "estado": "Entregado",
     "fecha": "28/04/2022"
-  },
-  {
-    "codigo": "WO-00097421",
-    "cliente": "LATAM",
-    "estado": "Entregado",
-    "fecha": "28/04/2022"
-  },
-  {
-    "codigo": "WO-00099597",
-    "cliente": "LATAM",
-    "estado": "Entregado",
-    "fecha": "06/05/2022"
-  },
-  {
-    "codigo": "WO-00100770",
-    "cliente": "LATAM",
-    "estado": "Entregado",
-    "fecha": "12/05/2022"
-  },
-  {
-    "codigo": "WO-00102118",
-    "cliente": "LATAM",
-    "estado": "Entregado",
-    "fecha": "18/05/2022"
-  },
-  {
-    "codigo": "WO-00102355",
-    "cliente": "LATAM",
-    "estado": "Entregado",
-    "fecha": "19/05/2022"
   }
 ]

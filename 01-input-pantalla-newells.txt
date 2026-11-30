@@ -68,6 +68,15 @@ LATAM
 Jhon Fredy Bahamon Bonilla
 2221858
 
+Aprobación pendiente
+WO-00504022
+30/11/2026 06:33 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Martha Ortegón Montenegro
+LATAM
+Jhon Fredy Bahamon Bonilla
+2214165
+
 En progreso
 WO-00503205
 26/11/2026 10:55 a. m.
@@ -76,6 +85,33 @@ Nikole Quesada
 LATAM
 Jhon Fredy Bahamon Bonilla
 2114081
+
+En progreso
+WO-00504021
+30/11/2026 06:28 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Carlos Andres Ospina
+LATAM
+Jhon Fredy Bahamon Bonilla
+2196292
+
+En progreso
+WO-00504023
+30/11/2026 06:39 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Maria Angelica Savid
+LATAM
+Jhon Fredy Bahamon Bonilla
+FPSTJE316W013
+
+En progreso
+WO-00504024
+30/11/2026 06:43 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Fabio Segura
+LATAM
+Jhon Fredy Bahamon Bonilla
+2204933
 
 Despachado
 WO-00501319
@@ -302,6 +338,15 @@ LATAM
 Jhon Fredy Bahamon Bonilla
 2221858
 
+Pre-terminado
+WO-00504020
+30/11/2026 06:22 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Carlos Sánchez
+LATAM
+Jhon Fredy Bahamon Bonilla
+2208825
+
 Entregado
 WO-00008264
 15/03/2021 05:55 p. m.
@@ -454,51 +499,6 @@ Edwin Ricardo Ramirez
 LATAM
 Jhon Fredy Bahamon Bonilla
 2117868
-
-Entregado
-WO-00097421
-28/04/2022 03:51 p. m.
-ALMACENES UNIVERSAL S.A.S.
-Isabel Tovar Cely
-LATAM
-Jhon Fredy Bahamon Bonilla
-2129371
-
-Entregado
-WO-00099597
-6/05/2022 12:18 p. m.
-ALMACENES UNIVERSAL S.A.S.
-Luis Guillermo Perdomo Alvarez
-LATAM
-Jhon Fredy Bahamon Bonilla
-BLST3AR2G013
-
-Entregado
-WO-00100770
-12/05/2022 10:42 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Jorge Andres Vargas Fernández
-LATAM
-Jhon Fredy Bahamon Bonilla
-CG120W012000
-
-Entregado
-WO-00102118
-18/05/2022 11:24 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Andrea Medina
-LATAM
-Jhon Fredy Bahamon Bonilla
-2129371
-
-Entregado
-WO-00102355
-19/05/2022 10:11 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Kelly Johanna Dusan
-LATAM
-Jhon Fredy Bahamon Bonilla
-2138251
 .© 2020 Newell Brands
 
 Órdenes de trabajo
