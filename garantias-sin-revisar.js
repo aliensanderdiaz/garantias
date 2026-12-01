@@ -115,17 +115,6 @@ let garantiasSinRevisar =   [
 "tipoDeServicio": "Garantía Oster"
 },
 {
-"_id": "6b08a6f44ec526aa3c3609c0",
-"fechaDeIngreso": "2026-11-26",
-"horaDeIngreso": "16:38:57",
-"codigo": "YCM327",
-"producto": "freidora oster de 3.8",
-"falla": "se apaga y no vuelve  a prender",
-"referencia": "CKSTAF38MNS-014",
-"lugarDeCompra": "LOGOBO DISTRIBUCIONES SAS",
-"tipoDeServicio": "Garantía Oster"
-},
-{
 "_id": "6b08a8be4ec526aa3c3609d3",
 "fechaDeIngreso": "2026-11-26",
 "horaDeIngreso": "16:46:35",

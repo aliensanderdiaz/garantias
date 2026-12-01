@@ -59,14 +59,32 @@ LATAM
 Jhon Fredy Bahamon Bonilla
 GCSTCW317013
 
-Aprobación pendiente
-WO-00502566
-24/11/2026 07:51 a. m.
+Nuevo
+WO-00504192
+30/11/2026 07:33 p. m.
 ALMACENES UNIVERSAL S.A.S.
-Maria Nury Losada
+Ines Vidarte
 LATAM
 Jhon Fredy Bahamon Bonilla
-2221858
+GCSTCW317013
+
+Nuevo
+WO-00504190
+30/11/2026 07:23 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Jaime Rivera Cortes
+LATAM
+Jhon Fredy Bahamon Bonilla
+2499013000
+
+Nuevo
+WO-00504191
+30/11/2026 07:29 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Juan Manuel Cedeño Perez
+LATAM
+Jhon Fredy Bahamon Bonilla
+GCSTCW317013
 
 Aprobación pendiente
 WO-00504022
@@ -339,6 +357,15 @@ Jhon Fredy Bahamon Bonilla
 2221858
 
 Pre-terminado
+WO-00502566
+24/11/2026 07:51 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Maria Nury Losada
+LATAM
+Jhon Fredy Bahamon Bonilla
+2221858
+
+Pre-terminado
 WO-00504020
 30/11/2026 06:22 a. m.
 ALMACENES UNIVERSAL S.A.S.
@@ -346,6 +373,15 @@ Carlos Sánchez
 LATAM
 Jhon Fredy Bahamon Bonilla
 2208825
+
+Pre-terminado
+WO-00504188
+30/11/2026 07:10 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Jorge Antonio Muñoz Espinoza
+LATAM
+Jhon Fredy Bahamon Bonilla
+2214165
 
 Entregado
 WO-00008264
@@ -463,42 +499,6 @@ Arley Santofimio Hernandez
 LATAM
 Jhon Fredy Bahamon Bonilla
 2499013000
-
-Entregado
-WO-00094493
-19/04/2022 09:51 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Cencosud Colombia Sas Metro Pitalito
-LATAM
-Jhon Fredy Bahamon Bonilla
-2118216
-
-Entregado
-WO-00095721
-22/04/2022 05:16 p. m.
-ALMACENES UNIVERSAL S.A.S.
-Cencosud Colombia Sas Metro Pitalito
-LATAM
-Jhon Fredy Bahamon Bonilla
-2118216
-
-Entregado
-WO-00096554
-26/04/2022 10:58 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Alvaro Andres Peña Calderón
-LATAM
-Jhon Fredy Bahamon Bonilla
-2116645
-
-Entregado
-WO-00097317
-28/04/2022 11:52 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Edwin Ricardo Ramirez
-LATAM
-Jhon Fredy Bahamon Bonilla
-2117868
 .© 2020 Newell Brands
 
 Órdenes de trabajo
