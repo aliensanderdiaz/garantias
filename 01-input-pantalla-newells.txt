@@ -86,14 +86,32 @@ LATAM
 Jhon Fredy Bahamon Bonilla
 GCSTCW317013
 
-Aprobación pendiente
-WO-00504022
-30/11/2026 06:33 a. m.
+Nuevo
+WO-00505095
+5/12/2026 10:46 a. m.
 ALMACENES UNIVERSAL S.A.S.
-Martha Ortegón Montenegro
+Gerson Eduardo Cordoba Escandon
 LATAM
 Jhon Fredy Bahamon Bonilla
-2214165
+BLST3AR2G013
+
+Nuevo
+WO-00505101
+5/12/2026 11:04 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Lilibeth Claros
+LATAM
+Jhon Fredy Bahamon Bonilla
+2204933
+
+Nuevo
+WO-00505102
+5/12/2026 11:11 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Diana N Guzmán
+LATAM
+Jhon Fredy Bahamon Bonilla
+2114081
 
 En progreso
 WO-00503205
@@ -105,24 +123,6 @@ Jhon Fredy Bahamon Bonilla
 2114081
 
 En progreso
-WO-00504021
-30/11/2026 06:28 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Carlos Andres Ospina
-LATAM
-Jhon Fredy Bahamon Bonilla
-2196292
-
-En progreso
-WO-00504023
-30/11/2026 06:39 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Maria Angelica Savid
-LATAM
-Jhon Fredy Bahamon Bonilla
-FPSTJE316W013
-
-En progreso
 WO-00504024
 30/11/2026 06:43 a. m.
 ALMACENES UNIVERSAL S.A.S.
@@ -131,29 +131,20 @@ LATAM
 Jhon Fredy Bahamon Bonilla
 2204933
 
-Despachado
-WO-00501319
-17/11/2026 01:38 p. m.
+En progreso
+WO-00505091
+5/12/2026 10:28 a. m.
 ALMACENES UNIVERSAL S.A.S.
-Nadia Lorena Calderon
+Yensy Paola Garzón
 LATAM
 Jhon Fredy Bahamon Bonilla
-2217256
+2197104
 
 Despachado
-WO-00501423
-17/11/2026 05:42 p. m.
+WO-00504023
+30/11/2026 06:39 a. m.
 ALMACENES UNIVERSAL S.A.S.
-Eneyda Alvis Rivera
-LATAM
-Jhon Fredy Bahamon Bonilla
-2174285
-
-Despachado
-WO-00501425
-17/11/2026 05:46 p. m.
-ALMACENES UNIVERSAL S.A.S.
-Matha Estela Andrade Vélez
+Maria Angelica Savid
 LATAM
 Jhon Fredy Bahamon Bonilla
 FPSTJE316W013
@@ -166,6 +157,24 @@ Maria Elvira De Los Angeles Rojas Gomez
 LATAM
 Jhon Fredy Bahamon Bonilla
 2121775
+
+Intervención técnica
+WO-00501319
+17/11/2026 01:38 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Nadia Lorena Calderon
+LATAM
+Jhon Fredy Bahamon Bonilla
+2217256
+
+Intervención técnica
+WO-00501425
+17/11/2026 05:46 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Matha Estela Andrade Vélez
+LATAM
+Jhon Fredy Bahamon Bonilla
+FPSTJE316W013
 
 Pre-terminado
 WO-00493809
@@ -184,15 +193,6 @@ Doti Seguridad Sas
 LATAM
 Jhon Fredy Bahamon Bonilla
 2114081
-
-Pre-terminado
-WO-00495288
-17/10/2026 10:30 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Cesar Ricardo Santamaría Cortes
-LATAM
-Jhon Fredy Bahamon Bonilla
-2122070
 
 Pre-terminado
 WO-00497207
@@ -249,15 +249,6 @@ Jhon Fredy Bahamon Bonilla
 2140005
 
 Pre-terminado
-WO-00501155
-17/11/2026 06:43 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Carmiña Moreno Ramírez
-LATAM
-Jhon Fredy Bahamon Bonilla
-2197104
-
-Pre-terminado
 WO-00501158
 17/11/2026 06:47 a. m.
 ALMACENES UNIVERSAL S.A.S.
@@ -285,37 +276,10 @@ Jhon Fredy Bahamon Bonilla
 FPSTJE316W013
 
 Pre-terminado
-WO-00501169
-17/11/2026 07:16 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Nelson España
-LATAM
-Jhon Fredy Bahamon Bonilla
-2214165
-
-Pre-terminado
 WO-00501295
 17/11/2026 01:13 p. m.
 ALMACENES UNIVERSAL S.A.S.
 Isabel Cristina Lozano
-LATAM
-Jhon Fredy Bahamon Bonilla
-2204933
-
-Pre-terminado
-WO-00501313
-17/11/2026 01:31 p. m.
-ALMACENES UNIVERSAL S.A.S.
-Antonio Escobar Patiño
-LATAM
-Jhon Fredy Bahamon Bonilla
-2204933
-
-Pre-terminado
-WO-00501307
-17/11/2026 01:27 p. m.
-ALMACENES UNIVERSAL S.A.S.
-Angelica Maria Mañosca Vargas
 LATAM
 Jhon Fredy Bahamon Bonilla
 2204933
@@ -348,6 +312,15 @@ Jhon Fredy Bahamon Bonilla
 2214165
 
 Pre-terminado
+WO-00501423
+17/11/2026 05:42 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Eneyda Alvis Rivera
+LATAM
+Jhon Fredy Bahamon Bonilla
+2174285
+
+Pre-terminado
 WO-00502565
 24/11/2026 07:39 a. m.
 ALMACENES UNIVERSAL S.A.S.
@@ -375,10 +348,20 @@ Jhon Fredy Bahamon Bonilla
 2208825
 
 Pre-terminado
-WO-00504188
-30/11/2026 07:10 p. m.
+WO-00504021
+30/11/2026 06:28 a. m.
 ALMACENES UNIVERSAL S.A.S.
-Jorge Antonio Muñoz Espinoza
+Carlos Andres Ospina
+Si
+LATAM
+Jhon Fredy Bahamon Bonilla
+2196292
+
+Pre-terminado
+WO-00504022
+30/11/2026 06:33 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Martha Ortegón Montenegro
 LATAM
 Jhon Fredy Bahamon Bonilla
 2214165
@@ -499,6 +482,24 @@ Arley Santofimio Hernandez
 LATAM
 Jhon Fredy Bahamon Bonilla
 2499013000
+
+Entregado
+WO-00094493
+19/04/2022 09:51 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Cencosud Colombia Sas Metro Pitalito
+LATAM
+Jhon Fredy Bahamon Bonilla
+2118216
+
+Entregado
+WO-00095721
+22/04/2022 05:16 p. m.
+ALMACENES UNIVERSAL S.A.S.
+Cencosud Colombia Sas Metro Pitalito
+LATAM
+Jhon Fredy Bahamon Bonilla
+2118216
 .© 2020 Newell Brands
 
 Órdenes de trabajo

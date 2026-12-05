@@ -3,7 +3,7 @@
 
 
 
-let garantiasSinRevisar =   [
+let garantiasSinRevisar = [
 {
 "_id": "6af60f240171aea96f5e112b",
 "fechaDeIngreso": "2026-11-12",
@@ -60,17 +60,6 @@ let garantiasSinRevisar =   [
 "tipoDeServicio": "Garantía Oster"
 },
 {
-"_id": "6b05b00aa1d6ef7d52b0f3b8",
-"fechaDeIngreso": "2026-11-24",
-"horaDeIngreso": "10:40:57",
-"codigo": "OFQ095",
-"producto": "licuadora oster xpert",
-"falla": "no enciende",
-"referencia": "BLSTXPG-BW-013",
-"lugarDeCompra": "PUNTONET",
-"tipoDeServicio": "Garantía Oster"
-},
-{
 "_id": "6b074f37c161dcbf57c2abc6",
 "fechaDeIngreso": "2026-11-25",
 "horaDeIngreso": "16:12:21",
@@ -104,17 +93,6 @@ let garantiasSinRevisar =   [
 "tipoDeServicio": "Garantía Universal"
 },
 {
-"_id": "6b088b704ec526aa3c36092c",
-"fechaDeIngreso": "2026-11-26",
-"horaDeIngreso": "14:41:34",
-"codigo": "NMJ529",
-"producto": "licuadora exper roja",
-"falla": "no prede",
-"referencia": "BLST3A-R2G-013",
-"lugarDeCompra": "PAGUINA OSTER",
-"tipoDeServicio": "Garantía Oster"
-},
-{
 "_id": "6b08a8be4ec526aa3c3609d3",
 "fechaDeIngreso": "2026-11-26",
 "horaDeIngreso": "16:46:35",
@@ -126,17 +104,51 @@ let garantiasSinRevisar =   [
 "tipoDeServicio": "Garantía Oster"
 },
 {
-"_id": "6b0996ed942e8210914b451d",
-"fechaDeIngreso": "2026-11-27",
-"horaDeIngreso": "09:42:52",
-"codigo": "PVG744",
-"producto": "plancha vertical  pro",
-"falla": "no hace la funcion del vapor",
-"referencia": "L95830",
-"lugarDeCompra": "UNICO",
+"_id": "6b0eff785601000a8a142de5",
+"fechaDeIngreso": "2026-12-01",
+"horaDeIngreso": "12:10:15",
+"codigo": "GDF100",
+"producto": "batidora universal",
+"falla": "los bastidores pegan tiene defecto y suena feo",
+"referencia": "L92801",
+"lugarDeCompra": "MERCADO LIBRE",
 "tipoDeServicio": "Garantía Universal"
+},
+{
+"_id": "6b0f29630477ffb34b41aaba",
+"fechaDeIngreso": "2026-12-01",
+"horaDeIngreso": "15:09:06",
+"codigo": "IAU013",
+"producto": "plancha universal a vapor",
+"falla": "no calienta",
+"referencia": "L95495",
+"lugarDeCompra": "NOVAVENTA",
+"tipoDeServicio": "Garantía Universal"
+},
+{
+"_id": "6b1036cdaccab1754f13a2ef",
+"fechaDeIngreso": "2026-12-02",
+"horaDeIngreso": "10:18:36",
+"codigo": "LJS207",
+"producto": "licuadora oster clasica",
+"falla": "no prende",
+"referencia": "BLST4655",
+"lugarDeCompra": "ALKOMPRAR",
+"tipoDeServicio": "Garantía Oster"
+},
+{
+"_id": "6b1084e4d308fe2cd3a7abad",
+"fechaDeIngreso": "2026-12-02",
+"horaDeIngreso": "15:51:46",
+"codigo": "SLK956",
+"producto": "fteidora Oster digital",
+"falla": "no asa nada prende pero no hace la función",
+"referencia": "CKSTAF75WDSSDF-013",
+"lugarDeCompra": "ALKOMPRAR",
+"tipoDeServicio": "Garantía Oster"
 }
 ]
+
 
 // "codigo": "RLA742", motor
 
