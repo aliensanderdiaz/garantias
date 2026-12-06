@@ -160,7 +160,7 @@ let htmlContainerGarantiasSinRevisar = '<hr><p>'
 
 garantiasSinRevisar.forEach((servicio, index) => {
     htmlContainerGarantiasSinRevisar += `
-        <br>${ index + 1 } - ${servicio.fechaDeIngreso} - ${ servicio.horaDeIngreso } - *${ servicio.codigo }* - ${ servicio.tipoDeServicio } - ${ servicio.producto } - Falla: ${ servicio.falla } - Lugar de Compra: ${ servicio.lugarDeCompra } - Referencia: ${ servicio.referencia }<br>
+        <br>${ index + 1 } - ${servicio.fechaDeIngreso} - ${ servicio.horaDeIngreso } - *${ servicio.codigo }* - ${ servicio.tipoDeServicio } - ${ servicio.producto } - Falla: ${ servicio.falla } - Lugar de Compra: ${ servicio.lugarDeCompra } - Referencia: ${ servicio.referencia } ${ servicio.observaciones.length > 0 ? '- Observaciones: ' + servicio.observaciones.map(item => `${item.fecha}-${item.descripcion}`).join(', ') : ''}<br>
     `
 })
 
