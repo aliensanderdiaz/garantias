@@ -14,7 +14,12 @@ let garantiasSinRevisar = [
 "referencia": "L75680",
 "lugarDeCompra": "TIENDA INN SAS",
 "tipoDeServicio": "Garantía Universal",
-"observaciones": []
+"observaciones": [
+{
+"descripcion": "se reparó con motor prestado, parece marcado xyf122",
+"fecha": "sábado, 12 de diciembre de 2026"
+}
+]
 },
 {
 "_id": "6af631300171aea96f5e118a",
@@ -75,21 +80,76 @@ let garantiasSinRevisar = [
 ]
 },
 {
-"_id": "6b1084e4d308fe2cd3a7abad",
-"fechaDeIngreso": "2026-12-02",
-"horaDeIngreso": "15:51:46",
-"codigo": "SLK956",
-"producto": "fteidora Oster digital",
-"falla": "no asa nada prende pero no hace la función",
+"_id": "6b1711e478882cea676d8ed9",
+"fechaDeIngreso": "2026-12-07",
+"horaDeIngreso": "15:06:58",
+"codigo": "MBK740",
+"producto": "freidora oster digital de 6",
+"falla": "no calienta",
 "referencia": "CKSTAF75WDSSDF-013",
-"lugarDeCompra": "ALKOMPRAR",
+"lugarDeCompra": "EXITO",
 "tipoDeServicio": "Garantía Oster",
-"observaciones": [
+"observaciones": []
+},
 {
-"descripcion": "no funciona la pagina, pedir motor, sensor, pieza trasera",
-"fecha": "sábado, 5 de diciembre de 2026"
-}
-]
+"_id": "6b171a49cfa128a6cd3d2870",
+"fechaDeIngreso": "2026-12-07",
+"horaDeIngreso": "15:42:48",
+"codigo": "UGO013",
+"producto": "plancha universal tradicional",
+"falla": "se merma la temperatura y es la segunda vez",
+"referencia": "L40600",
+"lugarDeCompra": "OLIMPICA",
+"tipoDeServicio": "Garantía Universal",
+"observaciones": []
+},
+{
+"_id": "6b19d07e580ea27ae058fc10",
+"fechaDeIngreso": "2026-12-09",
+"horaDeIngreso": "17:04:44",
+"codigo": "RAQ292",
+"producto": "ventilador universal de pared con control",
+"falla": "no gira a los lados",
+"referencia": "L75310",
+"lugarDeCompra": "VARIEDADES Y DETALLES LA ECONOMIA",
+"tipoDeServicio": "Garantía Universal",
+"observaciones": []
+},
+{
+"_id": "6b1b13b2f4e3c189e1657902",
+"fechaDeIngreso": "2026-12-10",
+"horaDeIngreso": "16:03:44",
+"codigo": "GTD351",
+"producto": "licuadora Oster",
+"falla": "se recalienta chispas el motor",
+"referencia": "BLST4655-013",
+"lugarDeCompra": "HOMECENTER",
+"tipoDeServicio": "Garantía Oster",
+"observaciones": []
+},
+{
+"_id": "6b1c0e754c75f669d949deb9",
+"fechaDeIngreso": "2026-12-11",
+"horaDeIngreso": "09:53:38",
+"codigo": "CPF387",
+"producto": "licuadora universal clasica",
+"falla": "no prende",
+"referencia": "L50803",
+"lugarDeCompra": "CACHARRERIA HOGAR PLASSS",
+"tipoDeServicio": "Garantía Universal",
+"observaciones": []
+},
+{
+"_id": "6b1c7b7ea35e7aed5562d020",
+"fechaDeIngreso": "2026-12-11",
+"horaDeIngreso": "17:38:52",
+"codigo": "ADG185",
+"producto": "freidora universal digital",
+"falla": "no prende ni calienta",
+"referencia": "L87580",
+"lugarDeCompra": "DULCE HOGAR",
+"tipoDeServicio": "Garantía Universal",
+"observaciones": []
 }
 ]
 

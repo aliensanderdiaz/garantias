@@ -33,13 +33,13 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-85139",
-    "estado": "Solicitud de validación para cambio de producto",
+    "estado": "Solicitud / producto",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "7731841",
     "referencia": "L75545",
     "producto": "VENTILADOR DYNAMIC VENTO",
     "falla": "Hélice Desalineado,Selector de velocidades En corto",
-    "s2": "",
+    "s2": "26020620",
     "fecha": "05/12/2026",
     "interno": "GBX335",
     "fechaIngreso": "2026-11-25",
@@ -65,13 +65,13 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-85134",
-    "estado": "Solicitud de validación para cambio de producto",
+    "estado": "Solicitud / producto",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "1075793047",
     "referencia": "L92801",
     "producto": "BATIDORA EASY MIX",
     "falla": "Motor Acoples dañados",
-    "s2": "",
+    "s2": "26020480",
     "fecha": "05/12/2026",
     "interno": "GDF100",
     "fechaIngreso": "2026-12-01",
@@ -97,7 +97,7 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-85107",
-    "estado": "Solicitud / repuesto",
+    "estado": "En reparación",
     "tipo": "REPARACIONES (GARANTIAS)",
     "clienteId": "1093588843",
     "referencia": "L95830",
@@ -109,7 +109,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-27",
     "productoIngreso": "plancha vertical  pro",
     "lugarDeCompra": "UNICO",
-    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba"
+    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba-[sábado, 12 de diciembre de 2026]enviaron cambio de producto el 10 de diciembre"
   },
   {
     "codigo": "GRT-84165",
@@ -141,7 +141,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-10-06",
     "productoIngreso": "planca universal artemisa iron",
     "lugarDeCompra": "ÚNICO",
-    "observaciones": "[jueves, 8 de octubre de 2026]resistencia, automatico, fusible - depronto den cambio"
+    "observaciones": "[jueves, 8 de octubre de 2026]resistencia, automatico, fusible - depronto den cambio-[miércoles, 9 de diciembre de 2026]Llega plancha"
   },
   {
     "codigo": "GRT-81400",
