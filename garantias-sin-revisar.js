@@ -2,27 +2,6 @@ let respuesta = {
 "ok": true,
 "data": [
 {
-"_id": "6af60f240171aea96f5e112b",
-"fechaDeIngreso": "2026-11-12",
-"horaDeIngreso": "14:10:25",
-"codigo": "XYT122",
-"producto": "ventilador universal digital.",
-"falla": "frenado",
-"referencia": "L75680",
-"lugarDeCompra": "TIENDA INN SAS",
-"tipoDeServicio": "Garantía Universal",
-"observaciones": [
-{
-"descripcion": "se reparó con motor prestado, parece marcado xyf122",
-"fecha": "sábado, 12 de diciembre de 2026"
-},
-{
-"descripcion": "se entrega ventilador a el señor",
-"fecha": "martes, 15 de diciembre de 2026"
-}
-]
-},
-{
 "_id": "6af631300171aea96f5e118a",
 "fechaDeIngreso": "2026-11-12",
 "horaDeIngreso": "16:35:42",
@@ -35,23 +14,6 @@ let respuesta = {
 "observaciones": []
 },
 {
-"_id": "6aff585622cb7576f1d82be6",
-"fechaDeIngreso": "2026-11-19",
-"horaDeIngreso": "15:13:08",
-"codigo": "BFQ054",
-"producto": "freidora oster digital",
-"falla": "no gradua el calor",
-"referencia": "CKSTAF40D-013",
-"lugarDeCompra": "COMERCIALIZADORA MAITTE",
-"tipoDeServicio": "Garantía Oster",
-"observaciones": [
-{
-"descripcion": "no se pudo ingresar, pedir sensor, display, tarjeta de mando",
-"fecha": "sábado, 5 de diciembre de 2026"
-}
-]
-},
-{
 "_id": "6b075860c161dcbf57c2abe3",
 "fechaDeIngreso": "2026-11-25",
 "horaDeIngreso": "16:51:26",
@@ -62,23 +24,6 @@ let respuesta = {
 "lugarDeCompra": "CENTRO COMPUHOGAR",
 "tipoDeServicio": "Garantía Oster",
 "observaciones": []
-},
-{
-"_id": "6b08a8be4ec526aa3c3609d3",
-"fechaDeIngreso": "2026-11-26",
-"horaDeIngreso": "16:46:35",
-"codigo": "NBO034",
-"producto": "batidora de mano y pedestal",
-"falla": "no prende el motor",
-"referencia": "FPSTHS3610-013",
-"lugarDeCompra": "LOS TRES ELEFANTES",
-"tipoDeServicio": "Garantía Oster",
-"observaciones": [
-{
-"descripcion": "no la pude ingresar, pedir motor",
-"fecha": "sábado, 5 de diciembre de 2026"
-}
-]
 },
 {
 "_id": "6b1711e478882cea676d8ed9",
@@ -198,6 +143,30 @@ let respuesta = {
 "referencia": "BLSTPRG-GPB",
 "lugarDeCompra": "MANSIÓN ELECTRODOMESTICOS",
 "tipoDeServicio": "Garantía Oster",
+"observaciones": []
+},
+{
+"_id": "6b254b7690176a90bec35b4c",
+"fechaDeIngreso": "2026-12-18",
+"horaDeIngreso": "10:04:19",
+"codigo": "AVX832",
+"producto": "licuadora oster",
+"falla": "no prende",
+"referencia": "BLSTPEG-BPB-013",
+"lugarDeCompra": "TODOS REPUESTOS NELSON",
+"tipoDeServicio": "Garantía Oster",
+"observaciones": []
+},
+{
+"_id": "6b25603ed31fe4afb6be4ee0",
+"fechaDeIngreso": "2026-12-18",
+"horaDeIngreso": "11:32:59",
+"codigo": "ZKB470",
+"producto": "ventilador universal pequeño",
+"falla": "no prende",
+"referencia": "L71300",
+"lugarDeCompra": "UNICO",
+"tipoDeServicio": "Garantía Universal",
 "observaciones": []
 }
 ]

@@ -1,7 +1,23 @@
 let garantiasUniversal = [
   {
+    "codigo": "GRT-85753",
+    "estado": "Solicitud / repuesto",
+    "tipo": "REPARACIONES (GARANTIAS)",
+    "clienteId": "1111338473",
+    "referencia": "L75680",
+    "producto": "VENTILADOR FRESH ULT  C REMOTO",
+    "falla": "Motor Bobinas en corto",
+    "s2": "26020947",
+    "fecha": "18/12/2026",
+    "interno": "XYT122",
+    "fechaIngreso": "2026-11-12",
+    "productoIngreso": "ventilador universal digital.",
+    "lugarDeCompra": "TIENDA INN SAS",
+    "observaciones": "[sábado, 12 de diciembre de 2026]se reparó con motor prestado, parece marcado xyf122-[martes, 15 de diciembre de 2026]se entrega ventilador a el señor"
+  },
+  {
     "codigo": "GRT-85144",
-    "estado": "Solicitud / producto",
+    "estado": "Por entregar",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "36314662",
     "referencia": "L60810",
@@ -33,7 +49,7 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-85139",
-    "estado": "Solicitud / producto",
+    "estado": "Por entregar",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "7731841",
     "referencia": "L75545",
@@ -65,7 +81,7 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-85134",
-    "estado": "Solicitud / producto",
+    "estado": "Por entregar",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "1075793047",
     "referencia": "L92801",
@@ -97,7 +113,7 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-85107",
-    "estado": "En reparación",
+    "estado": "Por entregar",
     "tipo": "REPARACIONES (GARANTIAS)",
     "clienteId": "1093588843",
     "referencia": "L95830",
@@ -125,11 +141,11 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-09",
     "productoIngreso": "bateria aliada",
     "lugarDeCompra": "D'TODO",
-    "observaciones": "[martes, 17 de noviembre de 2026]cambio"
+    "observaciones": "[martes, 17 de noviembre de 2026]cambio-[viernes, 18 de diciembre de 2026]se le entrega bateria  nueva"
   },
   {
     "codigo": "GRT-81952",
-    "estado": "Solicitud / producto",
+    "estado": "Por entregar",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "1083881336",
     "referencia": "L95495",
