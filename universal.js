@@ -1,19 +1,19 @@
 let garantiasUniversal = [
   {
     "codigo": "GRT-85144",
-    "estado": "Solicitud de validación para cambio de producto",
+    "estado": "Solicitud / producto",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "36314662",
     "referencia": "L60810",
     "producto": "TETERA 2.5L",
     "falla": "Cuerpo Manchado",
-    "s2": "",
+    "s2": "26020638",
     "fecha": "05/12/2026",
     "interno": "WUR434",
     "fechaIngreso": "2026-11-30",
     "productoIngreso": "tetera universal",
     "lugarDeCompra": "LANDER DE BOGOTA",
-    "observaciones": "[sábado, 5 de diciembre de 2026]producto oxidado piden cambio"
+    "observaciones": "[sábado, 5 de diciembre de 2026]producto oxidado piden cambio-[jueves, 17 de diciembre de 2026]Llega tetera"
   },
   {
     "codigo": "GRT-85143",
@@ -45,7 +45,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-25",
     "productoIngreso": "ventilador dinamic",
     "lugarDeCompra": "UNICO LANDER",
-    "observaciones": "[sábado, 5 de diciembre de 2026]Solicito helice y botonera o cambio de producto"
+    "observaciones": "[sábado, 5 de diciembre de 2026]Solicito helice y botonera o cambio de producto-[jueves, 17 de diciembre de 2026]Llega ventilador"
   },
   {
     "codigo": "GRT-85135",
@@ -77,7 +77,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-12-01",
     "productoIngreso": "batidora universal",
     "lugarDeCompra": "MERCADO LIBRE",
-    "observaciones": "[sábado, 5 de diciembre de 2026]solicito motor completo con piñones o cambio de producto"
+    "observaciones": "[sábado, 5 de diciembre de 2026]solicito motor completo con piñones o cambio de producto-[martes, 15 de diciembre de 2026]llego motor o batidora??"
   },
   {
     "codigo": "GRT-85133",
@@ -109,11 +109,11 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-27",
     "productoIngreso": "plancha vertical  pro",
     "lugarDeCompra": "UNICO",
-    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba-[sábado, 12 de diciembre de 2026]enviaron cambio de producto el 10 de diciembre"
+    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba-[sábado, 12 de diciembre de 2026]enviaron cambio de producto el 10 de diciembre-[martes, 15 de diciembre de 2026]llega plancha"
   },
   {
     "codigo": "GRT-84165",
-    "estado": "Solicitud / producto",
+    "estado": "Por entregar",
     "tipo": "CAMBIO PRODUCTO",
     "clienteId": "1007258170",
     "referencia": "L39135",

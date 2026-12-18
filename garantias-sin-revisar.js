@@ -1,9 +1,6 @@
-
-
-
-
-
-let garantiasSinRevisar = [
+let respuesta = {
+"ok": true,
+"data": [
 {
 "_id": "6af60f240171aea96f5e112b",
 "fechaDeIngreso": "2026-11-12",
@@ -18,6 +15,10 @@ let garantiasSinRevisar = [
 {
 "descripcion": "se reparó con motor prestado, parece marcado xyf122",
 "fecha": "sábado, 12 de diciembre de 2026"
+},
+{
+"descripcion": "se entrega ventilador a el señor",
+"fecha": "martes, 15 de diciembre de 2026"
 }
 ]
 },
@@ -150,8 +151,62 @@ let garantiasSinRevisar = [
 "lugarDeCompra": "DULCE HOGAR",
 "tipoDeServicio": "Garantía Universal",
 "observaciones": []
+},
+{
+"_id": "6b1d74c1d3cfa8a28085cd11",
+"fechaDeIngreso": "2026-12-12",
+"horaDeIngreso": "11:22:23",
+"codigo": "VRW312",
+"producto": "cafetera oster de 12 taza",
+"falla": "prende pero no sube el agua",
+"referencia": "BVSTDCS121B",
+"lugarDeCompra": "METRO",
+"tipoDeServicio": "Garantía Oster",
+"observaciones": []
+},
+{
+"_id": "6b214e899307fe38c3f19528",
+"fechaDeIngreso": "2026-12-15",
+"horaDeIngreso": "09:28:23",
+"codigo": "VRG413",
+"producto": "licuadora universal de 5 velocidades",
+"falla": "sale chispas el motor",
+"referencia": "L62187",
+"lugarDeCompra": "METRO",
+"tipoDeServicio": "Garantía Universal",
+"observaciones": []
+},
+{
+"_id": "6b2161d814f874ffbce257c1",
+"fechaDeIngreso": "2026-12-15",
+"horaDeIngreso": "10:50:45",
+"codigo": "KOE601",
+"producto": "licuadora oster exper",
+"falla": "no enciende",
+"referencia": "BLSTXPG-BE-013",
+"lugarDeCompra": "PUNTONET",
+"tipoDeServicio": "Garantía Oster",
+"observaciones": []
+},
+{
+"_id": "6b23fdf7eaab16076e228d41",
+"fechaDeIngreso": "2026-12-17",
+"horaDeIngreso": "10:21:26",
+"codigo": "XKB915",
+"producto": "licuadora oster 6 velocidad",
+"falla": "motor recalentado",
+"referencia": "BLSTPRG-GPB",
+"lugarDeCompra": "MANSIÓN ELECTRODOMESTICOS",
+"tipoDeServicio": "Garantía Oster",
+"observaciones": []
 }
 ]
+}
+
+
+
+
+let garantiasSinRevisar = respuesta.data
 
 
 // "codigo": "RLA742", motor

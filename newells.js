@@ -11,31 +11,20 @@ let garantiasNewells = [
     "observaciones": "[miércoles, 18 de noviembre de 2026]Alveiro dice que manejo, pero no dice porque?\n-[sábado, 21 de noviembre de 2026]hacer video-[miércoles, 9 de diciembre de 2026]se le entrega plancha a la señora"
   },
   {
-    "codigo": "WO-00503205",
+    "codigo": "WO-00504023",
     "cliente": "LATAM",
-    "estado": "En progreso",
-    "fecha": "26/11/2026",
-    "interno": "RFD919",
-    "fechaIngreso": "2026-10-30",
-    "productoIngreso": "licuadora oster",
-    "lugarDeCompra": "ALKOMPRAR",
-    "observaciones": "[jueves, 26 de noviembre de 2026]se repara con cable prestado-[viernes, 27 de noviembre de 2026]se envia rotulo a amasita-[lunes, 30 de noviembre de 2026]despachada"
-  },
-  {
-    "codigo": "WO-00504024",
-    "cliente": "LATAM",
-    "estado": "En progreso",
+    "estado": "Despachado",
     "fecha": "30/11/2026",
-    "interno": "VVT589",
+    "interno": "EVB901",
     "fechaIngreso": "2026-11-27",
-    "productoIngreso": "freidora oster 7.5 digital",
-    "lugarDeCompra": "SAN PEDRO",
-    "observaciones": "[lunes, 30 de noviembre de 2026]reparada con microsuiche-[viernes, 11 de diciembre de 2026]se le entrega freidora oster reparada con micro suiche prestado"
+    "productoIngreso": "extractor de jugos oster blanco",
+    "lugarDeCompra": "EXITO SAMPEDRO",
+    "observaciones": "[lunes, 30 de noviembre de 2026]motor-[martes, 15 de diciembre de 2026]llega motor-[martes, 15 de diciembre de 2026]reparada"
   },
   {
     "codigo": "WO-00504192",
     "cliente": "LATAM",
-    "estado": "En progreso",
+    "estado": "Despachado",
     "fecha": "30/11/2026",
     "interno": "EGE380",
     "fechaIngreso": "2026-11-24",
@@ -46,7 +35,7 @@ let garantiasNewells = [
   {
     "codigo": "WO-00504190",
     "cliente": "LATAM",
-    "estado": "En progreso",
+    "estado": "Despachado",
     "fecha": "30/11/2026",
     "interno": "TME758",
     "fechaIngreso": "2026-11-22",
@@ -57,79 +46,13 @@ let garantiasNewells = [
   {
     "codigo": "WO-00504191",
     "cliente": "LATAM",
-    "estado": "En progreso",
+    "estado": "Despachado",
     "fecha": "30/11/2026",
     "interno": "SZB899",
     "fechaIngreso": "2026-11-24",
     "productoIngreso": "plancha oster verde",
     "lugarDeCompra": "TODO HOGAR DEL HUILA ROSMIRA",
     "observaciones": "[lunes, 30 de noviembre de 2026]Reparada con termostato prestado, pedir explosivo para pedir termostato"
-  },
-  {
-    "codigo": "WO-00505095",
-    "cliente": "LATAM",
-    "estado": "En progreso",
-    "fecha": "05/12/2026",
-    "interno": "NMJ529",
-    "fechaIngreso": "2026-11-26",
-    "productoIngreso": "licuadora exper roja",
-    "lugarDeCompra": "PAGUINA OSTER",
-    "observaciones": "[sábado, 5 de diciembre de 2026]pedir tarjeta-[sábado, 5 de diciembre de 2026]pedir explosivo-[miércoles, 9 de diciembre de 2026]se pide tarjeta"
-  },
-  {
-    "codigo": "WO-00505101",
-    "cliente": "LATAM",
-    "estado": "En progreso",
-    "fecha": "05/12/2026",
-    "interno": "HSV262",
-    "fechaIngreso": "2026-12-02",
-    "productoIngreso": "freidora oster 7.5 digital",
-    "lugarDeCompra": "ALKOMPRAR",
-    "observaciones": "[sábado, 5 de diciembre de 2026]preguntar porque es una falla en la pestaña del tazon"
-  },
-  {
-    "codigo": "WO-00505102",
-    "cliente": "LATAM",
-    "estado": "En progreso",
-    "fecha": "05/12/2026",
-    "interno": "KVC358",
-    "fechaIngreso": "2026-12-01",
-    "productoIngreso": "licuadora oster clasica",
-    "lugarDeCompra": "EXITO SAN PEDRO",
-    "observaciones": "[sábado, 5 de diciembre de 2026]motor y suiche, pero cual suiche?-[sábado, 5 de diciembre de 2026]se tarjeta dice"
-  },
-  {
-    "codigo": "WO-00505145",
-    "cliente": "LATAM",
-    "estado": "En progreso",
-    "fecha": "05/12/2026",
-    "interno": "LJS207",
-    "fechaIngreso": "2026-12-02",
-    "productoIngreso": "licuadora oster clasica",
-    "lugarDeCompra": "ALKOMPRAR",
-    "observaciones": "[sábado, 5 de diciembre de 2026]suiche de tarjeta"
-  },
-  {
-    "codigo": "WO-00505290",
-    "cliente": "LATAM",
-    "estado": "En progreso",
-    "fecha": "07/12/2026",
-    "interno": "SLK956",
-    "fechaIngreso": "2026-12-02",
-    "productoIngreso": "fteidora Oster digital",
-    "lugarDeCompra": "ALKOMPRAR",
-    "observaciones": "[sábado, 5 de diciembre de 2026]no funciona la pagina, pedir motor, sensor, pieza trasera"
-  },
-  {
-    "codigo": "WO-00504023",
-    "cliente": "LATAM",
-    "estado": "Despachado",
-    "fecha": "30/11/2026",
-    "interno": "EVB901",
-    "fechaIngreso": "2026-11-27",
-    "productoIngreso": "extractor de jugos oster blanco",
-    "lugarDeCompra": "EXITO SAMPEDRO",
-    "observaciones": "[lunes, 30 de noviembre de 2026]motor"
   },
   {
     "codigo": "WO-00505091",
@@ -140,7 +63,29 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-24",
     "productoIngreso": "licuadora oster xpert",
     "lugarDeCompra": "PUNTONET",
-    "observaciones": "[sábado, 5 de diciembre de 2026]pedir tarjeta"
+    "observaciones": "[sábado, 5 de diciembre de 2026]pedir tarjeta-[lunes, 14 de diciembre de 2026]llega tarjeta-[martes, 15 de diciembre de 2026]reparada"
+  },
+  {
+    "codigo": "WO-00505095",
+    "cliente": "LATAM",
+    "estado": "Despachado",
+    "fecha": "05/12/2026",
+    "interno": "NMJ529",
+    "fechaIngreso": "2026-11-26",
+    "productoIngreso": "licuadora exper roja",
+    "lugarDeCompra": "PAGUINA OSTER",
+    "observaciones": "[sábado, 5 de diciembre de 2026]pedir tarjeta-[sábado, 5 de diciembre de 2026]pedir explosivo-[miércoles, 9 de diciembre de 2026]se pide tarjeta"
+  },
+  {
+    "codigo": "WO-00505101",
+    "cliente": "LATAM",
+    "estado": "Despachado",
+    "fecha": "05/12/2026",
+    "interno": "HSV262",
+    "fechaIngreso": "2026-12-02",
+    "productoIngreso": "freidora oster 7.5 digital",
+    "lugarDeCompra": "ALKOMPRAR",
+    "observaciones": "[sábado, 5 de diciembre de 2026]preguntar porque es una falla en la pestaña del tazon"
   },
   {
     "codigo": "WO-00505141",
@@ -151,7 +96,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-25",
     "productoIngreso": "batidora oster de 5 velocidades",
     "lugarDeCompra": "HOMECENTER",
-    "observaciones": "[sábado, 5 de diciembre de 2026]motor recalentado para cambio"
+    "observaciones": "[sábado, 5 de diciembre de 2026]motor recalentado para cambio-[lunes, 14 de diciembre de 2026]llega motor-[martes, 15 de diciembre de 2026]REPARADA el codigo lo escribieron como XZ297-[martes, 15 de diciembre de 2026]XVZ297\n"
   },
   {
     "codigo": "WO-00505150",
@@ -162,7 +107,18 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-19",
     "productoIngreso": "cafetera Oster  de 12 taza",
     "lugarDeCompra": "ALKOMPRAR",
-    "observaciones": "[sábado, 5 de diciembre de 2026]termostato y fusible"
+    "observaciones": "[sábado, 5 de diciembre de 2026]termostato y fusible-[lunes, 14 de diciembre de 2026]llega termostato-[lunes, 14 de diciembre de 2026]llega resistencia-[martes, 15 de diciembre de 2026]reparada"
+  },
+  {
+    "codigo": "WO-00505290",
+    "cliente": "LATAM",
+    "estado": "Despachado",
+    "fecha": "07/12/2026",
+    "interno": "SLK956",
+    "fechaIngreso": "2026-12-02",
+    "productoIngreso": "fteidora Oster digital",
+    "lugarDeCompra": "ALKOMPRAR",
+    "observaciones": "[sábado, 5 de diciembre de 2026]no funciona la pagina, pedir motor, sensor, pieza trasera"
   },
   {
     "codigo": "WO-00497201",
@@ -217,7 +173,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-03",
     "productoIngreso": "licuadora oster clasica",
     "lugarDeCompra": "ALMACENES UNIVERSAL",
-    "observaciones": "[martes, 17 de noviembre de 2026]pedir motor-[viernes, 20 de noviembre de 2026]Llega motor -[sábado, 28 de noviembre de 2026]reparada"
+    "observaciones": "[martes, 17 de noviembre de 2026]pedir motor-[viernes, 20 de noviembre de 2026]Llega motor -[sábado, 28 de noviembre de 2026]reparada-[lunes, 14 de diciembre de 2026]se le entrega licuadora reparada con motor nuevo"
   },
   {
     "codigo": "WO-00501151",
@@ -338,7 +294,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-12",
     "productoIngreso": "licuadora oster reversible negra",
     "lugarDeCompra": "LOS MUEBLES REBATATOS",
-    "observaciones": "[martes, 17 de noviembre de 2026]tarjeta-[viernes, 4 de diciembre de 2026]llego tarjeta el 26 de noviembre, alejandra no aviso, no se que mas repuestos llegaron en esa guia-[sábado, 5 de diciembre de 2026]reparada-[viernes, 11 de diciembre de 2026]se envia correo para que manden guia de despacho"
+    "observaciones": "[martes, 17 de noviembre de 2026]tarjeta-[viernes, 4 de diciembre de 2026]llego tarjeta el 26 de noviembre, alejandra no aviso, no se que mas repuestos llegaron en esa guia-[sábado, 5 de diciembre de 2026]reparada-[viernes, 11 de diciembre de 2026]se envia correo para que manden guia de despacho-[lunes, 14 de diciembre de 2026]se envia rotulo a amasitas"
   },
   {
     "codigo": "WO-00501425",
@@ -360,7 +316,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-12",
     "productoIngreso": "cafetera Oster primalatte bar portacapsulas",
     "lugarDeCompra": "HOMECENTER",
-    "observaciones": "[martes, 24 de noviembre de 2026]funciona perfectamente"
+    "observaciones": "[martes, 24 de noviembre de 2026]funciona perfectamente-[miércoles, 16 de diciembre de 2026]entregado "
   },
   {
     "codigo": "WO-00502566",
@@ -372,6 +328,17 @@ let garantiasNewells = [
     "productoIngreso": "cafeter oster primalatte",
     "lugarDeCompra": "HOMECENTER",
     "observaciones": "[martes, 24 de noviembre de 2026]se pide valvula solenoide y tarjetas-[viernes, 27 de noviembre de 2026]Cambio de Producto"
+  },
+  {
+    "codigo": "WO-00503205",
+    "cliente": "LATAM",
+    "estado": "Pre-terminado",
+    "fecha": "26/11/2026",
+    "interno": "RFD919",
+    "fechaIngreso": "2026-10-30",
+    "productoIngreso": "licuadora oster",
+    "lugarDeCompra": "ALKOMPRAR",
+    "observaciones": "[jueves, 26 de noviembre de 2026]se repara con cable prestado-[viernes, 27 de noviembre de 2026]se envia rotulo a amasita-[lunes, 30 de noviembre de 2026]despachada-[lunes, 14 de diciembre de 2026]van a dar carta"
   },
   {
     "codigo": "WO-00504020",
@@ -405,6 +372,39 @@ let garantiasNewells = [
     "productoIngreso": "freidora oster",
     "lugarDeCompra": "MANSIÓN ELECTRODOMESTICOS",
     "observaciones": "[lunes, 30 de noviembre de 2026]se pide carta"
+  },
+  {
+    "codigo": "WO-00504024",
+    "cliente": "LATAM",
+    "estado": "Pre-terminado",
+    "fecha": "30/11/2026",
+    "interno": "VVT589",
+    "fechaIngreso": "2026-11-27",
+    "productoIngreso": "freidora oster 7.5 digital",
+    "lugarDeCompra": "SAN PEDRO",
+    "observaciones": "[lunes, 30 de noviembre de 2026]reparada con microsuiche-[viernes, 11 de diciembre de 2026]se le entrega freidora oster reparada con micro suiche prestado-[lunes, 14 de diciembre de 2026]van a dar carta"
+  },
+  {
+    "codigo": "WO-00505102",
+    "cliente": "LATAM",
+    "estado": "Pre-terminado",
+    "fecha": "05/12/2026",
+    "interno": "KVC358",
+    "fechaIngreso": "2026-12-01",
+    "productoIngreso": "licuadora oster clasica",
+    "lugarDeCompra": "EXITO SAN PEDRO",
+    "observaciones": "[sábado, 5 de diciembre de 2026]motor y suiche, pero cual suiche?-[sábado, 5 de diciembre de 2026]se tarjeta dice-[lunes, 14 de diciembre de 2026]van a dar carta"
+  },
+  {
+    "codigo": "WO-00505145",
+    "cliente": "LATAM",
+    "estado": "Pre-terminado",
+    "fecha": "05/12/2026",
+    "interno": "LJS207",
+    "fechaIngreso": "2026-12-02",
+    "productoIngreso": "licuadora oster clasica",
+    "lugarDeCompra": "ALKOMPRAR",
+    "observaciones": "[sábado, 5 de diciembre de 2026]suiche de tarjeta"
   },
   {
     "codigo": "WO-00008264",
