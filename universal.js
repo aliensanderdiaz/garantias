@@ -1,5 +1,80 @@
 let garantiasUniversal = [
   {
+    "codigo": "GRT-85931",
+    "estado": "Solicitud de validación para cambio de producto",
+    "tipo": "CAMBIO PRODUCTO",
+    "clienteId": "29552487",
+    "referencia": "L75310",
+    "producto": "VENTILADOR PARED C.REM 18\"",
+    "falla": "Motor sÍncrono Bobinas en corto",
+    "s2": "",
+    "fecha": "21/12/2026",
+    "interno": "RAQ292",
+    "fechaIngreso": "2026-12-09",
+    "productoIngreso": "ventilador universal de pared con control",
+    "lugarDeCompra": "VARIEDADES Y DETALLES LA ECONOMIA",
+    "observaciones": "[lunes, 21 de diciembre de 2026]se requiere motor de oscilacion o validacion cambio"
+  },
+  {
+    "codigo": "GRT-85911",
+    "estado": "Solicitud / repuesto",
+    "tipo": "REPARACIONES (GARANTIAS)",
+    "clienteId": "1079032058",
+    "referencia": "L71300",
+    "producto": "VENTILADOR COMPACT FRESH",
+    "falla": "Motor Bobinas en corto",
+    "s2": "26021097",
+    "fecha": "21/12/2026",
+    "interno": "ZKB470",
+    "fechaIngreso": "2026-12-18",
+    "productoIngreso": "ventilador universal pequeño",
+    "lugarDeCompra": "UNICO",
+    "observaciones": "[lunes, 21 de diciembre de 2026]se pide motor"
+  },
+  {
+    "codigo": "GRT-85908",
+    "estado": "Solicitud de validación para cambio de producto",
+    "tipo": "CAMBIO PRODUCTO",
+    "clienteId": "7723410",
+    "referencia": "L62187",
+    "producto": "LICUADORA ARTEMISA",
+    "falla": "Motor Bobinas en corto,Selector de velocidades En corto",
+    "s2": "",
+    "fecha": "21/12/2026"
+  },
+  {
+    "codigo": "GRT-85906",
+    "estado": "Solicitud / repuesto",
+    "tipo": "REPARACIONES (GARANTIAS)",
+    "clienteId": "11227790",
+    "referencia": "L62195",
+    "producto": "LICUADORA ICE POWER",
+    "falla": "Motor Eje dañado",
+    "s2": "26021096",
+    "fecha": "21/12/2026",
+    "interno": "KIJ227",
+    "fechaIngreso": "2026-12-18",
+    "productoIngreso": "licuadora universal",
+    "lugarDeCompra": "LANDER UNICO",
+    "observaciones": "[lunes, 21 de diciembre de 2026]se pide motor"
+  },
+  {
+    "codigo": "GRT-85902",
+    "estado": "Solicitud / repuesto",
+    "tipo": "REPARACIONES (GARANTIAS)",
+    "clienteId": "1110448809",
+    "referencia": "L87580",
+    "producto": "FREIDORA DE AIRE INOX 6.2 L",
+    "falla": "Microsuiche En corto",
+    "s2": "26021093",
+    "fecha": "21/12/2026",
+    "interno": "ADG185",
+    "fechaIngreso": "2026-12-11",
+    "productoIngreso": "freidora universal digital",
+    "lugarDeCompra": "DULCE HOGAR",
+    "observaciones": "[lunes, 21 de diciembre de 2026]reparado con microsuiche prestado"
+  },
+  {
     "codigo": "GRT-85753",
     "estado": "Solicitud / repuesto",
     "tipo": "REPARACIONES (GARANTIAS)",
@@ -61,7 +136,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-25",
     "productoIngreso": "ventilador dinamic",
     "lugarDeCompra": "UNICO LANDER",
-    "observaciones": "[sábado, 5 de diciembre de 2026]Solicito helice y botonera o cambio de producto-[jueves, 17 de diciembre de 2026]Llega ventilador"
+    "observaciones": "[sábado, 5 de diciembre de 2026]Solicito helice y botonera o cambio de producto-[jueves, 17 de diciembre de 2026]Llega ventilador-[lunes, 21 de diciembre de 2026]se le entrega ventilador nuevo"
   },
   {
     "codigo": "GRT-85135",
@@ -93,7 +168,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-12-01",
     "productoIngreso": "batidora universal",
     "lugarDeCompra": "MERCADO LIBRE",
-    "observaciones": "[sábado, 5 de diciembre de 2026]solicito motor completo con piñones o cambio de producto-[martes, 15 de diciembre de 2026]llego motor o batidora??"
+    "observaciones": "[sábado, 5 de diciembre de 2026]solicito motor completo con piñones o cambio de producto-[martes, 15 de diciembre de 2026]llego motor o batidora??-[lunes, 21 de diciembre de 2026]se le entrega batidora nueva"
   },
   {
     "codigo": "GRT-85133",
@@ -125,7 +200,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-11-27",
     "productoIngreso": "plancha vertical  pro",
     "lugarDeCompra": "UNICO",
-    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba-[sábado, 12 de diciembre de 2026]enviaron cambio de producto el 10 de diciembre-[martes, 15 de diciembre de 2026]llega plancha"
+    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba-[sábado, 12 de diciembre de 2026]enviaron cambio de producto el 10 de diciembre-[martes, 15 de diciembre de 2026]llega plancha-[sábado, 19 de diciembre de 2026]se entrega pancha nueva"
   },
   {
     "codigo": "GRT-84165",
@@ -160,22 +235,6 @@ let garantiasUniversal = [
     "observaciones": "[jueves, 8 de octubre de 2026]resistencia, automatico, fusible - depronto den cambio-[miércoles, 9 de diciembre de 2026]Llega plancha"
   },
   {
-    "codigo": "GRT-81400",
-    "estado": "Solicitud / repuesto",
-    "tipo": "REPARACIONES (GARANTIAS)",
-    "clienteId": "12118119",
-    "referencia": "L85330",
-    "producto": "OLLA ARROCERA TRADICI 7T NEGRA",
-    "falla": "Termofusible Sin continuidad",
-    "s2": "26016188",
-    "fecha": "30/09/2026",
-    "interno": "PVS637",
-    "fechaIngreso": "2026-09-15",
-    "productoIngreso": "olla arrocera 7taza  negra  universal",
-    "lugarDeCompra": "TIENDA POPULAR",
-    "observaciones": "[miércoles, 30 de septiembre de 2026]reparado con fusible-[martes, 6 de octubre de 2026]se le entrega olla arrocera a el señor reparada "
-  },
-  {
     "codigo": "GRT-81377",
     "estado": "Por entregar",
     "tipo": "REPARACIONES (GARANTIAS)",
@@ -193,7 +252,7 @@ let garantiasUniversal = [
   },
   {
     "codigo": "GRT-81375",
-    "estado": "En reparación",
+    "estado": "Por entregar",
     "tipo": "REPARACIONES (GARANTIAS)",
     "clienteId": "36181536",
     "referencia": "L71300",
@@ -205,7 +264,7 @@ let garantiasUniversal = [
     "fechaIngreso": "2026-09-17",
     "productoIngreso": "ventilador universal de mesa",
     "lugarDeCompra": "LANDER PAGIINA",
-    "observaciones": "[domingo, 27 de septiembre de 2026]pedir motor-[lunes, 5 de octubre de 2026]Llega motor"
+    "observaciones": "[domingo, 27 de septiembre de 2026]pedir motor-[lunes, 5 de octubre de 2026]Llega motor-[martes, 22 de diciembre de 2026]alejandra dice que le coloque por entregar, pero no se si esta reparado"
   },
   {
     "codigo": "GRT-81373",

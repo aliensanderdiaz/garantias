@@ -26,18 +26,6 @@ let respuesta = {
 "observaciones": []
 },
 {
-"_id": "6b1711e478882cea676d8ed9",
-"fechaDeIngreso": "2026-12-07",
-"horaDeIngreso": "15:06:58",
-"codigo": "MBK740",
-"producto": "freidora oster digital de 6",
-"falla": "no calienta",
-"referencia": "CKSTAF75WDSSDF-013",
-"lugarDeCompra": "EXITO",
-"tipoDeServicio": "Garantía Oster",
-"observaciones": []
-},
-{
 "_id": "6b171a49cfa128a6cd3d2870",
 "fechaDeIngreso": "2026-12-07",
 "horaDeIngreso": "15:42:48",
@@ -47,30 +35,6 @@ let respuesta = {
 "referencia": "L40600",
 "lugarDeCompra": "OLIMPICA",
 "tipoDeServicio": "Garantía Universal",
-"observaciones": []
-},
-{
-"_id": "6b19d07e580ea27ae058fc10",
-"fechaDeIngreso": "2026-12-09",
-"horaDeIngreso": "17:04:44",
-"codigo": "RAQ292",
-"producto": "ventilador universal de pared con control",
-"falla": "no gira a los lados",
-"referencia": "L75310",
-"lugarDeCompra": "VARIEDADES Y DETALLES LA ECONOMIA",
-"tipoDeServicio": "Garantía Universal",
-"observaciones": []
-},
-{
-"_id": "6b1b13b2f4e3c189e1657902",
-"fechaDeIngreso": "2026-12-10",
-"horaDeIngreso": "16:03:44",
-"codigo": "GTD351",
-"producto": "licuadora Oster",
-"falla": "se recalienta chispas el motor",
-"referencia": "BLST4655-013",
-"lugarDeCompra": "HOMECENTER",
-"tipoDeServicio": "Garantía Oster",
 "observaciones": []
 },
 {
@@ -86,30 +50,6 @@ let respuesta = {
 "observaciones": []
 },
 {
-"_id": "6b1c7b7ea35e7aed5562d020",
-"fechaDeIngreso": "2026-12-11",
-"horaDeIngreso": "17:38:52",
-"codigo": "ADG185",
-"producto": "freidora universal digital",
-"falla": "no prende ni calienta",
-"referencia": "L87580",
-"lugarDeCompra": "DULCE HOGAR",
-"tipoDeServicio": "Garantía Universal",
-"observaciones": []
-},
-{
-"_id": "6b1d74c1d3cfa8a28085cd11",
-"fechaDeIngreso": "2026-12-12",
-"horaDeIngreso": "11:22:23",
-"codigo": "VRW312",
-"producto": "cafetera oster de 12 taza",
-"falla": "prende pero no sube el agua",
-"referencia": "BVSTDCS121B",
-"lugarDeCompra": "METRO",
-"tipoDeServicio": "Garantía Oster",
-"observaciones": []
-},
-{
 "_id": "6b214e899307fe38c3f19528",
 "fechaDeIngreso": "2026-12-15",
 "horaDeIngreso": "09:28:23",
@@ -119,54 +59,23 @@ let respuesta = {
 "referencia": "L62187",
 "lugarDeCompra": "METRO",
 "tipoDeServicio": "Garantía Universal",
-"observaciones": []
+"observaciones": [
+{
+"descripcion": "Se solicita motor y suiche o validacion para cambio",
+"fecha": "lunes, 21 de diciembre de 2026"
+}
+]
 },
 {
-"_id": "6b2161d814f874ffbce257c1",
-"fechaDeIngreso": "2026-12-15",
-"horaDeIngreso": "10:50:45",
-"codigo": "KOE601",
-"producto": "licuadora oster exper",
-"falla": "no enciende",
-"referencia": "BLSTXPG-BE-013",
-"lugarDeCompra": "PUNTONET",
+"_id": "6b2aad59110ea43cf87dceb0",
+"fechaDeIngreso": "2026-12-22",
+"horaDeIngreso": "12:03:21",
+"codigo": "TNP024",
+"producto": "extractor de jugod Oster pequeño",
+"falla": "dejo de funcionar",
+"referencia": "FPSTJE316W",
+"lugarDeCompra": "HOMECENTER",
 "tipoDeServicio": "Garantía Oster",
-"observaciones": []
-},
-{
-"_id": "6b23fdf7eaab16076e228d41",
-"fechaDeIngreso": "2026-12-17",
-"horaDeIngreso": "10:21:26",
-"codigo": "XKB915",
-"producto": "licuadora oster 6 velocidad",
-"falla": "motor recalentado",
-"referencia": "BLSTPRG-GPB",
-"lugarDeCompra": "MANSIÓN ELECTRODOMESTICOS",
-"tipoDeServicio": "Garantía Oster",
-"observaciones": []
-},
-{
-"_id": "6b254b7690176a90bec35b4c",
-"fechaDeIngreso": "2026-12-18",
-"horaDeIngreso": "10:04:19",
-"codigo": "AVX832",
-"producto": "licuadora oster",
-"falla": "no prende",
-"referencia": "BLSTPEG-BPB-013",
-"lugarDeCompra": "TODOS REPUESTOS NELSON",
-"tipoDeServicio": "Garantía Oster",
-"observaciones": []
-},
-{
-"_id": "6b25603ed31fe4afb6be4ee0",
-"fechaDeIngreso": "2026-12-18",
-"horaDeIngreso": "11:32:59",
-"codigo": "ZKB470",
-"producto": "ventilador universal pequeño",
-"falla": "no prende",
-"referencia": "L71300",
-"lugarDeCompra": "UNICO",
-"tipoDeServicio": "Garantía Universal",
 "observaciones": []
 }
 ]
