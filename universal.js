@@ -40,7 +40,12 @@ let garantiasUniversal = [
     "producto": "LICUADORA ARTEMISA",
     "falla": "Motor Bobinas en corto,Selector de velocidades En corto",
     "s2": "",
-    "fecha": "21/12/2026"
+    "fecha": "21/12/2026",
+    "interno": "VRG413",
+    "fechaIngreso": "2026-12-15",
+    "productoIngreso": "licuadora universal de 5 velocidades",
+    "lugarDeCompra": "METRO",
+    "observaciones": "[lunes, 21 de diciembre de 2026]Se solicita motor y suiche o validacion para cambio"
   },
   {
     "codigo": "GRT-85906",
@@ -75,22 +80,6 @@ let garantiasUniversal = [
     "observaciones": "[lunes, 21 de diciembre de 2026]reparado con microsuiche prestado"
   },
   {
-    "codigo": "GRT-85753",
-    "estado": "Solicitud / repuesto",
-    "tipo": "REPARACIONES (GARANTIAS)",
-    "clienteId": "1111338473",
-    "referencia": "L75680",
-    "producto": "VENTILADOR FRESH ULT  C REMOTO",
-    "falla": "Motor Bobinas en corto",
-    "s2": "26020947",
-    "fecha": "18/12/2026",
-    "interno": "XYT122",
-    "fechaIngreso": "2026-11-12",
-    "productoIngreso": "ventilador universal digital.",
-    "lugarDeCompra": "TIENDA INN SAS",
-    "observaciones": "[sábado, 12 de diciembre de 2026]se reparó con motor prestado, parece marcado xyf122-[martes, 15 de diciembre de 2026]se entrega ventilador a el señor"
-  },
-  {
     "codigo": "GRT-85144",
     "estado": "Por entregar",
     "tipo": "CAMBIO PRODUCTO",
@@ -123,22 +112,6 @@ let garantiasUniversal = [
     "observaciones": "[sábado, 5 de diciembre de 2026]Cliente insatisfecho con la cantidad de vapor"
   },
   {
-    "codigo": "GRT-85139",
-    "estado": "Por entregar",
-    "tipo": "CAMBIO PRODUCTO",
-    "clienteId": "7731841",
-    "referencia": "L75545",
-    "producto": "VENTILADOR DYNAMIC VENTO",
-    "falla": "Hélice Desalineado,Selector de velocidades En corto",
-    "s2": "26020620",
-    "fecha": "05/12/2026",
-    "interno": "GBX335",
-    "fechaIngreso": "2026-11-25",
-    "productoIngreso": "ventilador dinamic",
-    "lugarDeCompra": "UNICO LANDER",
-    "observaciones": "[sábado, 5 de diciembre de 2026]Solicito helice y botonera o cambio de producto-[jueves, 17 de diciembre de 2026]Llega ventilador-[lunes, 21 de diciembre de 2026]se le entrega ventilador nuevo"
-  },
-  {
     "codigo": "GRT-85135",
     "estado": "Solicitud de validación para cambio de producto",
     "tipo": "CAMBIO PRODUCTO",
@@ -155,22 +128,6 @@ let garantiasUniversal = [
     "observaciones": "[sábado, 5 de diciembre de 2026]alveiro dice que esta bien, que es cliente incoforme"
   },
   {
-    "codigo": "GRT-85134",
-    "estado": "Por entregar",
-    "tipo": "CAMBIO PRODUCTO",
-    "clienteId": "1075793047",
-    "referencia": "L92801",
-    "producto": "BATIDORA EASY MIX",
-    "falla": "Motor Acoples dañados",
-    "s2": "26020480",
-    "fecha": "05/12/2026",
-    "interno": "GDF100",
-    "fechaIngreso": "2026-12-01",
-    "productoIngreso": "batidora universal",
-    "lugarDeCompra": "MERCADO LIBRE",
-    "observaciones": "[sábado, 5 de diciembre de 2026]solicito motor completo con piñones o cambio de producto-[martes, 15 de diciembre de 2026]llego motor o batidora??-[lunes, 21 de diciembre de 2026]se le entrega batidora nueva"
-  },
-  {
     "codigo": "GRT-85133",
     "estado": "Solicitud de validación para cambio de producto",
     "tipo": "CAMBIO PRODUCTO",
@@ -185,22 +142,6 @@ let garantiasUniversal = [
     "productoIngreso": "plancha universal a vapor",
     "lugarDeCompra": "NOVAVENTA",
     "observaciones": "[sábado, 5 de diciembre de 2026]se solicita termostato o cambio de producto"
-  },
-  {
-    "codigo": "GRT-85107",
-    "estado": "Por entregar",
-    "tipo": "REPARACIONES (GARANTIAS)",
-    "clienteId": "1093588843",
-    "referencia": "L95830",
-    "producto": "PLANCHA VERTICAL PRO",
-    "falla": "Resistencia Sin continuidad,Tanque Otro,Bomba de agua No funciona",
-    "s2": "26020309",
-    "fecha": "05/12/2026",
-    "interno": "PVG744",
-    "fechaIngreso": "2026-11-27",
-    "productoIngreso": "plancha vertical  pro",
-    "lugarDeCompra": "UNICO",
-    "observaciones": "[sábado, 5 de diciembre de 2026]resistencia tanque, bomba-[sábado, 12 de diciembre de 2026]enviaron cambio de producto el 10 de diciembre-[martes, 15 de diciembre de 2026]llega plancha-[sábado, 19 de diciembre de 2026]se entrega pancha nueva"
   },
   {
     "codigo": "GRT-84165",
