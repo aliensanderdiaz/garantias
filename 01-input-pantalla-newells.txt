@@ -95,15 +95,6 @@ LATAM
 Jhon Fredy Bahamon Bonilla
 2122070
 
-Intervención técnica
-WO-00507319
-18/12/2026 08:02 a. m.
-ALMACENES UNIVERSAL S.A.S.
-Enmanuel Pichardo Medina
-LATAM
-Jhon Fredy Bahamon Bonilla
-2121775
-
 Pre-terminado
 WO-00495276
 17/10/2026 07:22 a. m.
@@ -311,6 +302,15 @@ Miguel Angel Herrera Perdomo
 LATAM
 Jhon Fredy Bahamon Bonilla
 2204933
+
+Pre-terminado
+WO-00507319
+18/12/2026 08:02 a. m.
+ALMACENES UNIVERSAL S.A.S.
+Enmanuel Pichardo Medina
+LATAM
+Jhon Fredy Bahamon Bonilla
+2121775
 
 Pre-terminado
 WO-00507511

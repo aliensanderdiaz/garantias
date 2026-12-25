@@ -89,6 +89,7 @@ async function main() {
             if (data && data.ok && data.servicio) {
               // console.log({data});
               servicio.interno = data.servicio.codigo;
+              servicio.falla = data.servicio.falla;
               servicio.fechaIngreso = data.servicio.fechaDeIngreso;
               servicio.productoIngreso = data.servicio.producto;
               servicio.lugarDeCompra = data.servicio.lugarDeCompra;
@@ -167,6 +168,7 @@ async function main() {
           if (data && data.ok && data.servicio) {
             // console.log({data});
             servicio.interno = data.servicio.codigo;
+            servicio.falla = data.servicio.falla;
             servicio.fechaIngreso = data.servicio.fechaDeIngreso;
             servicio.productoIngreso = data.servicio.producto;
             servicio.lugarDeCompra = data.servicio.lugarDeCompra;
@@ -203,7 +205,7 @@ async function main() {
       clienteId: "",
       referencia: "",
       producto: "",
-      falla: "",
+      falla2: "",
       s2: "",
       fecha: "",
     };
@@ -218,7 +220,7 @@ async function main() {
         clienteId: array[3],
         referencia: array[4],
         producto: array[5],
-        falla: array[6],
+        falla2: array[6],
         s2: array[10],
         fecha: array[11],
       };
@@ -234,6 +236,7 @@ async function main() {
         if (data && data.ok && data.servicio) {
           // console.log({data});
           servicio.interno = data.servicio.codigo;
+          servicio.falla = data.servicio.falla;
           servicio.fechaIngreso = data.servicio.fechaDeIngreso;
           servicio.productoIngreso = data.servicio.producto;
           servicio.lugarDeCompra = data.servicio.lugarDeCompra;
