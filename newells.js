@@ -57,7 +57,7 @@ let garantiasNewells = [
     "fechaIngreso": "2026-11-24",
     "productoIngreso": "plancha oster",
     "lugarDeCompra": "TODOHOGAR DEL HUILA",
-    "observaciones": "[lunes, 30 de noviembre de 2026]pedir explosivo para pedir termostato-[viernes, 18 de diciembre de 2026]llega termostato WO-00504191"
+    "observaciones": "[lunes, 30 de noviembre de 2026]pedir explosivo para pedir termostato-[viernes, 18 de diciembre de 2026]llega termostato WO-00504191-[sábado, 26 de diciembre de 2026]buscar un termostato para reemplazar"
   },
   {
     "codigo": "WO-00495276",

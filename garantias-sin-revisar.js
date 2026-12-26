@@ -11,7 +11,12 @@ let respuesta = {
             "referencia": "L40600",
             "lugarDeCompra": "OLIMPICA",
             "tipoDeServicio": "Garantía Universal",
-            "observaciones": []
+            "observaciones": [
+                {
+                    "descripcion": "se le cambió termostato la primera vez y se le entregó el 19 de octubre de 2026",
+                    "fecha": "sábado, 26 de diciembre de 2026"
+                }
+            ]
         },
         {
             "_id": "6b1c0e754c75f669d949deb9",
